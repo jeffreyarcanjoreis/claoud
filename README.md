@@ -18,3 +18,7 @@ Este repositório foi criado para praticar abertura de Pull Requests, revisão d
 2. Clone o fork localmente
 3. Crie uma branch para sua alteração
 4. Faça o commit e abra um Pull Request
+
+## Projetos
+
+- [Vigia](vigia/README.md): vigilância do carro e da moto com a câmara do computador
